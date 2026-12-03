@@ -1,11 +1,7 @@
 ![SolDawn](assets/soldawn-banner.webp)
 
-<p align="center"><strong>Algorithms · Full-Stack Development</strong></p>
+## Hey, I’m SolDawn 👋
 
-I build and evaluate models, then develop the APIs and interfaces people use to work with them.
+I work on algorithms and build web apps from front to back. I like training models, running experiments, and figuring out what actually made a difference. I also write backend APIs and build the frontend people interact with.
 
-## How I build
-
-- **Measure first.** Establish a baseline, then profile where the time and memory go.
-- **Design for change.** Give components clear interfaces and make configuration easy to inspect.
-- **Test the full workflow.** Check that the behavior measured during training carries through to inference, and make failures easy to reproduce.
+Some days I’m staring at a training curve. Other days I’m trying to figure out why a button is two pixels off. Somehow the button takes longer.
