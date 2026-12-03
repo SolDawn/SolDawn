@@ -1,4 +1,4 @@
-![SolDawn](assets/soldawn-banner.svg)
+![SolDawn](assets/soldawn-ocean-sunrise.svg)
 
 ## Hey, I’m SolDawn 👋
 
