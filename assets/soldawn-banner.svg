@@ -1,59 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
   <title id="title">SolDawn</title>
-  <desc id="description">A pale gold sun rises above a blue horizon and casts light across the ground toward the SolDawn wordmark.</desc>
+  <desc id="description">The sun rises into a clear morning sky and casts golden light across the ground toward the SolDawn wordmark.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".82" gradientUnits="objectBoundingBox">
       <stop stop-color="#071527"/>
       <stop offset=".56" stop-color="#132a48"/>
       <stop offset="1" stop-color="#36617c"/>
     </linearGradient>
+    <linearGradient id="morning-sky" x2=".27" y2="1">
+      <stop stop-color="#a4d2ee"/>
+      <stop offset=".55" stop-color="#d5ebf6"/>
+      <stop offset="1" stop-color="#f9ecd0"/>
+    </linearGradient>
+    <linearGradient id="morning-ground" x2=".55" y2="1">
+      <stop stop-color="#edc792"/>
+      <stop offset=".38" stop-color="#e7c79c"/>
+      <stop offset="1" stop-color="#c7ad8a"/>
+    </linearGradient>
     <radialGradient id="daylight">
-      <stop stop-color="#ffebba" stop-opacity=".94"/>
-      <stop offset=".29" stop-color="#ffd8a4" stop-opacity=".72"/>
-      <stop offset=".58" stop-color="#a6c5d1" stop-opacity=".38"/>
-      <stop offset="1" stop-color="#87bddd" stop-opacity="0"/>
+      <stop stop-color="#ffe2a0" stop-opacity=".87"/>
+      <stop offset=".29" stop-color="#ffe3af" stop-opacity=".7"/>
+      <stop offset=".58" stop-color="#fff0cf" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#fff0cf" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="sun" x2=".1" y2="1">
-      <stop stop-color="#fff9de"/>
-      <stop offset=".64" stop-color="#ffe8ae"/>
-      <stop offset="1" stop-color="#ffc77e"/>
+      <stop stop-color="#fff9d2"/>
+      <stop offset=".64" stop-color="#ffe397"/>
+      <stop offset="1" stop-color="#ffd081"/>
     </linearGradient>
     <linearGradient id="plain" x2="1" y2=".22">
       <stop stop-color="#071424"/>
       <stop offset=".58" stop-color="#142e4a"/>
       <stop offset="1" stop-color="#355b73"/>
     </linearGradient>
-    <radialGradient id="sky-light">
-      <stop stop-color="#fce2b0" stop-opacity=".39"/>
-      <stop offset=".57" stop-color="#b3d5e3" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#b3d5e3" stop-opacity="0"/>
-    </radialGradient>
     <linearGradient id="horizon" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#c8deed" stop-opacity=".16"/>
-      <stop offset=".56" stop-color="#ffd49b" stop-opacity=".4"/>
+      <stop stop-color="#fff6df" stop-opacity=".38"/>
+      <stop offset=".56" stop-color="#fff3cc" stop-opacity=".67"/>
       <stop offset=".78" stop-color="#fff4cc" stop-opacity=".96"/>
       <stop offset="1" stop-color="#f8dcad" stop-opacity=".37"/>
     </linearGradient>
     <linearGradient id="ground-light" x1="0" y1="0" x2="970" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8cadb" stop-opacity=".19"/>
-      <stop offset=".49" stop-color="#cac9ba" stop-opacity=".31"/>
-      <stop offset=".8" stop-color="#f4c988" stop-opacity=".56"/>
-      <stop offset="1" stop-color="#fff1c5" stop-opacity=".83"/>
+      <stop stop-color="#ffdeb4" stop-opacity=".44"/>
+      <stop offset=".49" stop-color="#ffe7ac" stop-opacity=".56"/>
+      <stop offset=".8" stop-color="#fff0c8" stop-opacity=".81"/>
+      <stop offset="1" stop-color="#fffae3" stop-opacity=".97"/>
     </linearGradient>
-    <linearGradient id="wordmark-light" x1="-250" y1="0" x2="70" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="morning-edge" x1="-380" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#fff" stop-opacity="0"/>
       <stop offset="1" stop-color="#fff"/>
     </linearGradient>
     <text id="wordmark" x="78" y="229" font-family="Arial, Helvetica, sans-serif" font-size="125" font-weight="700" letter-spacing="-5">SolDawn</text>
-    <mask id="wordmark-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="274">
-      <g class="wordmark-light">
-        <rect x="-290" width="1490" height="274" fill="url(#wordmark-light)"/>
+    <mask id="morning-light" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="400">
+      <g class="morning-edge">
+        <rect x="-380" width="1580" height="400" fill="url(#morning-edge)"/>
       </g>
     </mask>
     <linearGradient id="cloud">
-      <stop stop-color="#a1d1e2" stop-opacity="0"/>
-      <stop offset=".55" stop-color="#badee7" stop-opacity=".33"/>
-      <stop offset="1" stop-color="#e9f3f5" stop-opacity=".07"/>
+      <stop stop-color="#fff6df" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#fff7e5" stop-opacity=".49"/>
+      <stop offset="1" stop-color="#fff9ed" stop-opacity=".14"/>
     </linearGradient>
     <clipPath id="above-horizon">
       <rect width="1200" height="274"/>
@@ -70,34 +75,31 @@
       .sunrise { animation: rise 6.2s cubic-bezier(.18,.69,.26,1) both; }
       .daylight { animation: brighten 6.2s ease-out both; }
       .starlight { animation: fade-stars 5s ease-out both; }
-      .ground-rays, .sky-wash {
-        transform-origin: 939px 274px;
-        animation: light-crosses 5.4s cubic-bezier(.35,0,.23,1) .55s both;
-      }
+      .ground-rays { animation: light-crosses 5.4s ease-out .55s both; }
       .horizon-light { animation: brighten 4.2s ease-out .5s both; }
-      .wordmark-light { animation: light-wordmark 4.2s cubic-bezier(.35,0,.23,1) 1.8s both; }
+      .morning-edge { animation: daybreak 5.9s cubic-bezier(.4,0,.23,1) .25s both; }
     }
     @keyframes rise {
-      from { transform: translateY(82px); }
+      from { transform: translateY(133px); }
       to { transform: translateY(0); }
     }
     @keyframes brighten { from { opacity: .23; } to { opacity: 1; } }
-    @keyframes fade-stars { from { opacity: .86; } to { opacity: .18; } }
+    @keyframes fade-stars { from { opacity: .86; } to { opacity: 0; } }
     @keyframes light-crosses {
-      from { opacity: 0; transform: scaleX(.08); }
+      from { opacity: 0; }
       24% { opacity: .66; }
-      to { opacity: 1; transform: scaleX(1); }
+      to { opacity: 1; }
     }
-    @keyframes light-wordmark {
-      from { transform: translateX(890px); }
+    @keyframes daybreak {
+      from { transform: translateX(1600px); }
       to { transform: translateX(0); }
     }
   </style>
   <g clip-path="url(#frame)">
     <rect width="1200" height="400" fill="url(#sky)"/>
-    <ellipse class="daylight" cx="939" cy="248" rx="495" ry="270" fill="url(#daylight)"/>
-    <ellipse class="sky-wash" cx="517" cy="259" rx="634" ry="176" fill="url(#sky-light)"/>
-    <g class="starlight" fill="#e5f1fa" opacity=".18">
+    <rect width="1200" height="274" fill="url(#morning-sky)" mask="url(#morning-light)"/>
+    <ellipse class="daylight" cx="939" cy="247" rx="475" ry="244" fill="url(#daylight)" clip-path="url(#above-horizon)"/>
+    <g class="starlight" fill="#e5f1fa" opacity="0">
       <circle cx="608" cy="75" r="1.5"/>
       <circle cx="696" cy="48" r="1.1"/>
       <circle cx="746" cy="91" r="1.4"/>
@@ -110,11 +112,12 @@
       <path d="M695 222c161-20 332-25 505-22v4c-202 2-335 8-505 18Z"/>
     </g>
     <g clip-path="url(#above-horizon)">
-      <circle class="sunrise" cx="939" cy="249" r="75" fill="url(#sun)" stroke="#fff6d5" stroke-width="1"/>
+      <circle class="sunrise" cx="939" cy="214" r="75" fill="url(#sun)" stroke="#fff6d5" stroke-width="1"/>
     </g>
     <path d="M0 274h1200v126H0Z" fill="url(#plain)"/>
+    <rect y="274" width="1200" height="126" fill="url(#morning-ground)" mask="url(#morning-light)"/>
     <g clip-path="url(#below-horizon)">
-      <g class="ground-rays" fill="url(#ground-light)">
+      <g class="ground-rays" fill="url(#ground-light)" mask="url(#morning-light)">
         <path d="M903 274h57L217 402H-28v-43Z" opacity=".3"/>
         <path d="M924 274h24L27 395H-42v-17Z" opacity=".38"/>
         <path d="M945 274h19L385 345 64 377Z" opacity=".68"/>
@@ -123,7 +126,7 @@
       </g>
     </g>
     <path class="horizon-light" d="M0 273h1200v1.5H0Z" fill="url(#horizon)"/>
-    <use href="#wordmark" fill="#b5c9d8"/>
-    <use href="#wordmark" fill="#fff1d8" mask="url(#wordmark-mask)"/>
+    <use href="#wordmark" fill="#f0e8d9"/>
+    <use href="#wordmark" fill="#21394a" stroke="#f2ead5" stroke-width="1.5" stroke-opacity=".33" paint-order="stroke" mask="url(#morning-light)"/>
   </g>
 </svg>
