@@ -1,7 +1,7 @@
-![SolDawn](assets/soldawn-banner.webp)
+![SolDawn](assets/soldawn-banner.svg)
 
 ## Hey, I’m SolDawn 👋
 
-I work on algorithms and build web apps from front to back. I like training models, running experiments, and figuring out what actually made a difference. I also write backend APIs and build the frontend people interact with.
+I work on algorithms and build software, from models and developer tools to full-stack applications. I train and test models, write backend services and APIs, and build the frontends people actually use. What I enjoy most is taking a rough idea all the way to something that works.
 
-Some days I’m staring at a training curve. Other days I’m trying to figure out why a button is two pixels off. Somehow the button takes longer.
+If I have to do something three times, there’s a decent chance the fourth time comes with a command-line tool.
